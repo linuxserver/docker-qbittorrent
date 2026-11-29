@@ -43,8 +43,8 @@ libbsd                                                    0.12.2-r0         apk
 libbz2                                                    1.0.8-r6          apk       
 libcrypto3                                                3.5.9-r1          apk       
 libcurl                                                   8.23.0-r0         apk       
-libexpat                                                  2.10.0-r0         apk       
-libffi                                                    3.8.1-r0          apk       
+libexpat                                                  2.11.0-r0         apk       
+libffi                                                    3.8.2-r0          apk       
 libgcc                                                    15.2.0-r5         apk       
 libidn2                                                   2.3.8-r0          apk       
 libintl                                                   1.0-r0            apk       
@@ -75,7 +75,7 @@ qbt                                                       1.8.24285.1       dotn
 readline                                                  8.3.3-r1          apk       
 runtimepack.Microsoft.NETCore.App.Runtime.linux-musl-x64  6.0.35            dotnet    
 scanelf                                                   1.3.9-r1          apk       
-shadow                                                    4.18.0-r1         apk       
+shadow                                                    4.20.4-r0         apk       
 skalibs-libs                                              2.15.0.0-r0       apk       
 sqlite-libs                                               3.53.4-r0         apk       
 ssl_client                                                1.37.0-r31        apk       
@@ -83,4 +83,4 @@ tzdata                                                    2026f-r0          apk
 utmps-libs                                                0.1.3.3-r0        apk       
 xz-libs                                                   5.8.4-r0          apk       
 zlib                                                      1.4-r0            apk       
-zstd-libs                                                 1.5.7-r2          apk       
+zstd-libs                                                 1.6.0-r1          apk       
